@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html class="no-js" lang="zxx">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Covai Education Foundation • Foundation</title>
+  <meta name="description" content="Covai Education Foundation - Get in touch with us">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo/favicon.png">
+  <!-- CSS libraries -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/font-awesome-pro.css">
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <link rel="stylesheet" href="assets/css/nice-select.css">
+  <link rel="stylesheet" href="assets/css/custom-animation.css">
+  <link rel="stylesheet" href="assets/css/spacing.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    :root {
+      --primary: #03594E;
+      --primary-light: #e8f5f3;
+      --primary-dark: #02463d;
+      --gold: #F8C62F;
+      --text-dark: #1a1a1a;
+      --text-gray: #6c757d;
+      --white: #ffffff;
+      --bg-light: #f8fafc;
+      --border-light: #e9ecef;
+      --shadow-sm: 0 2px 12px rgba(0,0,0,0.04);
+      --shadow-md: 0 8px 30px rgba(0,0,0,0.06);
+      --shadow-lg: 0 20px 50px rgba(3,89,78,0.08);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Foundation Info Cards */
+    .foundation-info-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+      height: 100%;
+      text-align: center;
+    }
+
+    .foundation-info-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+      border-color: rgba(3,89,78,0.15);
+    }
+
+    .foundation-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 28px;
+      color: var(--primary);
+    }
+
+    .foundation-info-card h4 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    .foundation-info-card p {
+      color: var(--text-gray);
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* Contact Form */
+    .contact-form-wrapper {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 50px 45px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
+    }
+
+    .contact-form-wrapper .form-label {
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .contact-form-wrapper .form-control,
+    .contact-form-wrapper .nice-select {
+      height: 52px;
+      border-radius: 12px;
+      border: 1px solid var(--border-light);
+      padding: 12px 18px;
+      font-size: 15px;
+      color: var(--text-dark);
+      background: var(--bg-light);
+      transition: var(--transition);
+      width: 100%;
+    }
+
+    .contact-form-wrapper .form-control:focus,
+    .contact-form-wrapper .nice-select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(3,89,78,0.08);
+      outline: none;
+      background: var(--white);
+    }
+
+    .contact-form-wrapper textarea.form-control {
+      height: 140px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      background: var(--primary);
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      width: 100%;
+      letter-spacing: 0.5px;
+    }
+
+    .submit-btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(3,89,78,0.2);
+    }
+
+    /* Contact Info Sidebar */
+    .contact-info-sidebar {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px 30px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
+      height: 100%;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .contact-info-item:last-child {
+      border-bottom: none;
+    }
+
+    .contact-info-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .contact-info-text h5 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+    }
+
+    .contact-info-text p,
+    .contact-info-text a {
+      color: var(--text-gray);
+      font-size: 14px;
+      text-decoration: none;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .contact-info-text a:hover {
+      color: var(--primary);
+    }
+
+    .social-links-contact {
+      display: flex;
+      gap: 12px;
+      margin-top: 25px;
+      padding-top: 25px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .social-link-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 18px;
+      transition: var(--transition);
+    }
+
+    .social-link-icon:hover {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    /* Section title */
+    .it-section-subtitle {
+      display: inline-block;
+      font-size: 16px;
+      font-weight: 600;
+      color: #03594E;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+      position: relative;
+      padding-left: 45px;
+    }
+
+    .it-section-subtitle::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 2px;
+      background: #03594E;
+    }
+
+    .it-section-title {
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #1a1a1a;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 991px) {
+      .contact-form-wrapper {
+        padding: 35px 25px;
+      }
+      .it-section-title {
+        font-size: 32px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .contact-form-wrapper {
+        padding: 25px 18px;
+      }
+      .it-section-title {
+        font-size: 26px;
+      }
+      .foundation-info-card {
+        padding: 22px 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <button class="scroll-top scroll-to-target" data-target="html"><i class="far fa-angle-double-up"></i></button>
+
+  <!-- ========== HEADER ========== -->
+  <header class="it-header-height">
+    <div class="it-header-top-area black-bg it-header-top-ptb">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-5 col-lg-6 col-md-6">
+            <div class="it-header-top-contact-wrap d-flex align-items-center">
+              <ul class="d-flex align-items-center flex-wrap">
+                <li class="me-4">
+                  <div class="it-header-top-contact d-flex align-items-center">
+                    <span><i class="fa-light fa-phone"></i></span>
+                    <a class="border-line" href="tel:+919500815784">+91 95008 15784</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="it-header-top-contact d-flex align-items-center">
+                    <span><i class="fa-light fa-envelope"></i></span>
+                    <a class="border-line" href="mailto:covaieducationfoundation@gmail.com">covaieducationfoundation@gmail.com</a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-7 col-lg-6 col-md-6">
+            <div class="it-header-top-right-action d-flex align-items-center justify-content-end">
+              <div class="it-header-top-login-box d-none d-md-block">
+                <a href="#">Admission Open For India & Abroad Studies</a>
+              </div>
+              <div class="it-header-top-social-box align-items-center d-none d-md-flex ms-4">
+                <span>Follow Us:</span>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="header-sticky" class="it-header-area it-header-ptb p-relative">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-2 col-lg-3 col-md-4 col-6">
+            <div class="it-header-logo">
+              <a href="index.html"><img src="assets/img/logo/logo-black.png" alt="Covai Education Foundation"></a>
+            </div>
+          </div>
+          <div class="col-xl-7 d-none d-xl-block">
+            <div class="it-header-menu">
+              <nav class="it-menu-content">
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li class="has-dropdown">
+                    <a href="#">Education</a>
+                    <ul class="it-submenu submenu">
+                      <li><a href="overseas-education.html">Overseas Education</a></li>
+                      <li><a href="india-abroad.html">India & Abroad</a></li>
+                      <li><a href="foundation.html">Foundation</a></li>
+                      <li><a href="study-loan.html">Study Loan</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+          <div class="col-xl-3 col-lg-9 col-md-8 col-6">
+            <div class="it-header-right-action d-flex justify-content-end align-items-center">
+              <a href="contact.html" class="it-btn-yellow d-none d-md-flex">
+                <span><span class="text-1">Apply Now</span><span class="text-2">Apply Now</span></span>
+                <i class="fa-light fa-arrow-right"></i>
+              </a>
+              <div class="it-header-bar d-xl-none">
+                <button class="it-menu-bar"><span><i class="fa-light fa-bars-staggered"></i></span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== BREADCRUMB ========== -->
+    <div class="it-breadcrumb-area fix z-index-1" data-background="assets/img/shape/breadcrumb-1-bg.png">
+      <img class="it-breadcrumb-shape-1" src="assets/img/shape/breadcrumb-1-1.png" alt="">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xxl-5 col-xl-6 col-lg-6 col-md-6">
+            <div class="it-breadcrumb-content z-index-1">
+              <div class="it-breadcrumb-title-box">
+                <h3 class="it-breadcrumb-title it-split-text it-split-in-right">Foundation</h3>
+              </div>
+              <div class="it-breadcrumb-list-wrap">
+                <div class="it-breadcrumb-list">
+                  <span><a href="index.html">Home</a></span>
+                  <span class="dvdr"><i class="fas fa-chevron-right"></i></span>
+                  <span>Foundation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-7 col-xl-6 col-lg-6 col-md-6">
+            <div class="it-breadcrumb-thumb z-index-1 text-end">
+              <img src="assets/img/breadcrumb/course-v4-breadcrumb.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== ABOUT FOUNDATION SECTION ========== -->
+    <div class="pt-120 pb-60">
+      <div class="container">
+        <div class="row justify-content-center mb-60">
+          <div class="col-lg-8 text-center">
+            <span class="it-section-subtitle">Covai Education Foundation</span>
+            <h2 class="it-section-title mb-20">Empowering Students Through Education</h2>
+            <p class="text-gray" style="font-size:1.05rem; line-height:1.8;">
+              Founded in 2018, Covai Education Company is committed to helping village students and underserved communities achieve higher positions in life through education. We believe every student deserves the right opportunity to learn, grow, and succeed.
+            </p>
+          </div>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="row gx-4 mb-60">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="foundation-info-card">
+              <div class="foundation-icon">
+                <i class="fas fa-eye"></i>
+              </div>
+              <h4>Our Vision</h4>
+              <p>To empower every aspiring student with access to world-class medical education and create future healthcare professionals who can serve globally with knowledge, compassion, and excellence.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="foundation-info-card">
+              <div class="foundation-icon">
+                <i class="fas fa-bullseye"></i>
+              </div>
+              <h4>Our Mission</h4>
+              <p>We execute every process of the students' life cycle. We continuously strive effectively and efficiently to achieve optimal results and earn respect from society.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="foundation-info-card">
+              <div class="foundation-icon">
+                <i class="fas fa-hand-holding-heart"></i>
+              </div>
+              <h4>Our Promise</h4>
+              <p>Provide transparent, ethical, and student-focused guidance at every step. Support with visa, travel, and settlement assistance ensuring continuous care throughout the academic journey.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== CONTACT FORM SECTION ========== -->
+    <div class="pb-130">
+      <div class="container">
+        <div class="row justify-content-center mb-50">
+          <div class="col-lg-8 text-center">
+            <span class="it-section-subtitle">Get In Touch</span>
+            <h2 class="it-section-title mb-15">Contact Our Foundation</h2>
+            <p style="color: var(--text-gray); font-size: 1rem;">Have questions? Fill out the form below and our team will get back to you within 24 hours.</p>
+          </div>
+        </div>
+
+        <div class="row gx-4">
+          <!-- Contact Form -->
+          <div class="col-lg-7 mb-4">
+            <div class="contact-form-wrapper">
+              <form id="foundationContactForm">
+                <div class="row">
+                  <div class="col-md-6 mb-4">
+                    <label class="form-label">Full Name *</label>
+                    <input type="text" class="form-control" placeholder="Enter your full name" required>
+                  </div>
+                  <div class="col-md-6 mb-4">
+                    <label class="form-label">Email Address *</label>
+                    <input type="email" class="form-control" placeholder="Enter your email address" required>
+                  </div>
+                  <div class="col-md-6 mb-4">
+                    <label class="form-label">Phone Number *</label>
+                    <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                  </div>
+                  <div class="col-md-6 mb-4">
+                    <label class="form-label">Interested Country</label>
+                    <select class="form-control" style="appearance: auto; -webkit-appearance: auto;">
+                      <option value="">Select Country</option>
+                      <option value="timor-leste">Timor-Leste</option>
+                      <option value="russia">Russia</option>
+                      <option value="uzbekistan">Uzbekistan</option>
+                      <option value="vietnam">Vietnam</option>
+                      <option value="georgia">Georgia</option>
+                      <option value="bosnia">Bosnia</option>
+                      <option value="philippines">Philippines</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col-12 mb-4">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-control" placeholder="Tell us about your requirements..." rows="4"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="submit-btn">
+                      <i class="fas fa-paper-plane me-2"></i> Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact Info Sidebar -->
+          <div class="col-lg-5 mb-4">
+            <div class="contact-info-sidebar">
+              <h4 style="font-weight: 700; color: var(--text-dark); margin-bottom: 8px;">Contact Information</h4>
+              <p style="color: var(--text-gray); font-size: 14px; margin-bottom: 25px;">Reach out to us through any of these channels</p>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="contact-info-text">
+                  <h5>Phone</h5>
+                  <a href="tel:+919500815784">+91 95008 15784</a><br>
+                  <a href="tel:+919042815784">+91 90428 15784</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-info-text">
+                  <h5>Email</h5>
+                  <a href="mailto:covaieducationfoundation@gmail.com">covaieducationfoundation@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-info-text">
+                  <h5>Headquarters</h5>
+                  <p>Coimbatore, Chennai<br>Tamil Nadu, India</p>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-info-text">
+                  <h5>Working Hours</h5>
+                  <p>Monday - Saturday<br>9:00 AM - 7:00 PM</p>
+                </div>
+              </div>
+
+              <div class="social-links-contact">
+                <a href="#" class="social-link-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-link-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link-icon"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link-icon"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== NEWSLETTER ========== -->
+    
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <section class="it-footer-wrap it-footer-style-2 fix">
+      <div class="it-footer-area z-index-1 pt-120 pb-80" data-background="assets/img/shape/footer-bg-3-1.jpg">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-50">
+              <div class="it-footer-widget">
+                <div class="it-footer-widget-logo mb-25">
+                  <a href="index.html"><img src="assets/img/logo/logo-black.png" alt="logo"></a>
+                </div>
+                <h4 class="it-footer-widget-title">About Company</h4>
+                <div class="it-footer-widget-text">
+                  <p>We provide professional educational and training solutions designed to help students and professionals achieve their career goals through quality learning experiences.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-50">
+              <div class="it-footer-widget">
+                <h4 class="it-footer-widget-title">Quick Links</h4>
+                <div class="it-footer-widget-menu">
+                  <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="overseas-education.html">Overseas Education</a></li>
+                    <li><a href="india-abroad.html">India & Abroad</a></li>
+                    <li><a href="foundation.html">Foundation</a></li>
+                    <li><a href="study-loan.html">Study Loan</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-50">
+              <div class="it-footer-widget">
+                <h4 class="it-footer-widget-title">Our Courses</h4>
+                <div class="it-footer-widget-menu">
+                  <ul>
+                    <li><a href="courses.html">Medical Courses</a></li>
+                    <li><a href="courses.html">Engineering</a></li>
+                    <li><a href="courses.html">Allied Health Science</a></li>
+                    <li><a href="courses.html">Management Studies</a></li>
+                    <li><a href="courses.html">Nursing</a></li>
+                    <li><a href="courses.html">Agriculture</a></li>
+                    <li><a href="courses.html">Law Courses</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 mb-50">
+              <div class="it-footer-widget">
+                <h4 class="it-footer-widget-title">Contact Details</h4>
+                <div class="it-footer-widget-contact mb-30">
+                  <ul>
+                    <li>
+                      <span><strong>Phone:</strong></span><br>
+                      <a href="tel:+919500815784">+91 95008 15784</a>
+                    </li>
+                    <li class="mt-15">
+                      <span><strong>Email:</strong></span><br>
+                      <a href="mailto:covaieducationfoundation@gmail.com">covaieducationfoundation@gmail.com</a>
+                    </li>
+                    <li class="mt-15">
+                      <span><strong>Address:</strong></span><br>
+                      Coimbatore, Tamil Nadu, India
+                    </li>
+                  </ul>
+                </div>
+                <div class="it-footer-widget-social d-flex align-items-center gap-3">
+                  <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="it-copyright-area it-copyright-ptb theme-bg">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12">
+              <div class="it-copyright-left text-center">
+                <p class="mb-0">
+                  Copyright © <script>document.write(new Date().getFullYear());</script> All Rights Reserved | Developed By
+                  <a href="https://chennaileads.com/" target="_blank">ChennaiLeads</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </footer>
+
+  <!-- JS Libraries -->
+  <script src="assets/js/jquery.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/purecounter.js"></script>
+  <script src="assets/js/range-slider.js"></script>
+  <script src="assets/js/nice-select.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/isotope-pkgd.js"></script>
+  <script src="assets/js/slick.min.js"></script>
+  <script src="assets/js/wow.js"></script>
+  <script src="assets/js/countdown.js"></script>
+  <script src="assets/js/magnific-popup.js"></script>
+  <script src="assets/js/imagesloaded-pkgd.js"></script>
+  <script src="assets/js/parallax.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Contact Form Submission -->
+  <script>
+    document.getElementById('foundationContactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for contacting Covai Education Foundation! Our team will get back to you within 24 hours.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
